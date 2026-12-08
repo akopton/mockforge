@@ -3,3 +3,5 @@
 
 # Executable produced by a default build on Unix-like systems.
 /mockforge
+
+.DS_STORE
