@@ -1,7 +1,17 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"os"
+
+	"github.com/aleksander.kopton/mockforge/internal/config"
+)
 
 func main() {
-	fmt.Println("MockForge starting...")
+	cfg, err := config.Load("examples/basic.json")
+	if err != nil {
+		fmt.Fprintln(os.Stderr, err)
+		os.Exit(1)
+	}
+	fmt.Printf("MockForge configuration loaded: host=%s port=%d endpoints=%d\n", cfg.Server.Host, cfg.Server.Port, len(cfg.Endpoints))
 }

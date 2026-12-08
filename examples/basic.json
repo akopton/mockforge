@@ -1,0 +1,25 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 9090
+  },
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "response": {
+        "status": 200,
+        "headers": {"Content-Type": "application/json"},
+        "body": {"status": "ok"}
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/items",
+      "response": {
+        "status": 201,
+        "body": {"id": 1, "created": true}
+      }
+    }
+  ]
+}
