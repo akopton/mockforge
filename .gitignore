@@ -1,0 +1,5 @@
+# Executable produced by the documented Windows build command.
+/mockforge.exe
+
+# Executable produced by a default build on Unix-like systems.
+/mockforge
